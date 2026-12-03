@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f2f8;
+    color: #292943;
+}
+
+header {
+    background: #292943;
+    color: white;
+    padding: 35px 22px;
+    border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #c7c5d9;
+}
+
+main {
+    padding: 20px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.resumen div {
+    background: white;
+    padding: 18px 5px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.resumen h2 {
+    color: #7564d8;
+    font-size: 26px;
+}
+
+.resumen p {
+    font-size: 12px;
+    color: #777;
+}
+
+.formulario, .actividades {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 14px;
+    background: white;
+}
+
+textarea {
+    height: 85px;
+    resize: none;
+}
+
+button {
+    border: none;
+    padding: 12px;
+    border-radius: 9px;
+    background: #7564d8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button {
+    width: 100%;
+}
+
+.filtros {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.filtros button {
+    background: #eeeafb;
+    color: #6555bd;
+    font-size: 12px;
+}
+
+.tarea {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.tarea h3 {
+    margin-bottom: 7px;
+}
+
+.tarea p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.tarea.completada {
+    opacity: .55;
+}
+
+.tarea.completada h3 {
+    text-decoration: line-through;
+}
+
+.prioridad {
+    font-weight: bold;
+}
+
+.alta { color: #df5555 !important; }
+.media { color: #d89b32 !important; }
+.baja { color: #27966c !important; }
+
+.botones {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.botones button {
+    flex: 1;
+    font-size: 12px;
+}
+
+.eliminar {
+    background: #df5555;
+}
+
+.completar {
+    background: #27966c;
+}
+
+.vacio {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 12px;
+}
